@@ -1,0 +1,145 @@
+html {
+background-color: rgb(0, 0, 0);
+color:rgb(248, 239, 228);
+font-style: Arial ;
+    font-size:14px;
+}
+.index-butten{
+  background-color: #000000;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  font-size: 17px;
+ }
+
+
+
+.wrapper{
+background-color:black;
+padding: 5 0 5 0;
+
+}
+
+.header{
+height: 15px;
+}
+
+.top-menu{
+    text-align: center;
+        font-size:16px;
+    padding-top:40px;
+    padding-bottom: 250px;
+}
+
+.top-menu-butten{
+ background-color: #ffffff;
+  color: rgb(6, 3, 3);
+  padding: 10px;
+  text-align: center;
+
+  font-size: 13px;
+  margin: 4px 2px;
+  border-radius: 17px;    
+}
+
+.site-id{
+    text-align: center;
+    color:rgb(255, 255, 255);
+    font-size:larger;
+    padding-top: 40px;
+    
+}
+
+.Slow-Drip-Society{
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.882);
+    color:rgb(255, 255, 255);
+       font-size:16px;
+    padding-top: 40px;
+}
+
+
+.tagline{
+    text-align:center;
+    font-size: small;
+     padding-top: 45px;
+    
+}
+
+.begin-the-brew-1{
+    text-align:center;
+        font-size:14px;
+    padding-top: 25px;
+    padding-bottom: 270px;
+    background-image: linear-gradient(to top, rgb(213, 202, 146), rgb(79, 77, 65), rgb(0, 0, 0));
+}
+
+.begin-the-brew-2{
+  background-color: #ffffff;
+  color: rgb(6, 3, 3);
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 13px;
+  margin: 4px 2px;
+  border-radius: 17px;
+}
+
+.begin-the-brew-butten{
+  background-color: #ffffff;
+  color: rgb(6, 3, 3);
+  padding: 10px;
+  text-align: center;
+
+  font-size: 13px;
+  margin: 4px 2px;
+  border-radius: 17px;}
+
+
+.Join-paragraph{
+background-color: rgb(81, 81, 81);
+}
+
+.Join{ 
+padding-top: 90px;
+padding-bottom: 25px;
+text-align:center;
+font-size: large;
+
+}
+
+.Join-details-1{
+   text-align:center;
+   font-size: small;
+   padding-top: 20px;
+    
+}
+
+.Join-details-2{
+   text-align:center;
+   font-size: small;
+   padding-top: 20px;
+   padding-bottom: 90px;
+
+}
+
+.get-started-butten
+{
+     background-color: #ffffff;
+  color: rgb(6, 3, 3);
+  padding: 10px;
+  text-align: center;
+
+  font-size: 13px;
+  margin: 4px 2px;
+  border-radius: 17px;}
+
+
+
+
+.mindful{
+  text-align:left;
+  font-size: 262px;
+  padding-top: 60px;
+      
+}
